@@ -1,0 +1,7 @@
+# Meridian Business Analysis Crew — dependencies.
+
+crewai[google-genai]>=0.86.0   # agent/crew orchestration + native Gemini provider
+litellm>=1.89.0                # routed-through provider with 429/503 retry+backoff
+crewai-tools>=0.25.0           # SerperDevTool (web search)
+pyyaml>=6.0                    # load backstory.yaml
+python-dotenv>=1.0            # optional: load keys from a local .env file

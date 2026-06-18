@@ -1,0 +1,40 @@
+# Secrets — never commit real keys
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Tooling / IDE
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.idea/
+.vscode/
+
+# Run artifacts / scratch
+*.log
+run.log
+models.json
+gem_models.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# GSD / incidental planning artifacts (not part of the deliverable)
+.planning/
